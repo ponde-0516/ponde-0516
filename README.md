@@ -1,16 +1,27 @@
-## Hi there 👋
+現在、Java / Spring Bootを中心としたバックエンド技術を学習・実践しているエンジニア志望です。
 
-<!--
-**ponde-0516/ponde-0516** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+前職では約3年間、ハードウェアの現地試験調整の業務に従事しました。システムが仕様通りに、かつ安全に稼働するかを担保する「緻密な検証・QA（品質保証）」の経験と視点を持っています。この「品質へのこだわり」を、ソフトウェア開発やテスト工程にも活かしたいと考えています。
 
-Here are some ideas to get you started:
+## 🛠 技術スタック
+- **言語**: Java (21),PL/SQL
+- **フレームワーク**: Spring Boot, MyBatis
+- **フロントエンド**: HTML, CSS, JavaScript, Thymeleaf
+- **データベース**: Oracle, PostgreSQL
+- **ツール**: Git, GitHub, Eclipse, OsqlEdit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 ポートフォリオ
+
+### 1. チーム開発: Migikiki_No_Atelier
+- **概要**: 架空の会社にあった商品管理しすてむを改良して、通販システム等を機能として追加改修を行った
+- **担当**: 商品一覧表示機能、商品管理機能、レイアウト改修
+- **リポジトリ**: [https://github.com/ponde-0516/Migikiki_No_Atelier]
+
+### 2. 個人開発: [※来週以降に作成するアプリ名を記載]
+- **概要**: MyBatisとSpring Bootを用いた〇〇アプリ（2026年8月末完成予定）
+- **リポジトリ**: [完成後にURLを記載]
+
+## 🌱 現在取り組んでいること・興味があること
+- **Discord Botの開発 (Java)**
+  現在、個人の探求としてJavaでのBot開発に挑戦しています。Eclipse側からではなく、Discord側から起動処理を行えるような仕組みづくりを検証中です。
+- **テストコード (JUnit) の実装**
+  自身の強みである「試験調整」のスキルをコードに落とし込むため、自動テストの実装について学習を進めています。
